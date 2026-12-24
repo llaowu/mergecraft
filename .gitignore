@@ -1,0 +1,50 @@
+# 依赖
+node_modules/
+
+# 构建产物
+dist/
+
+# Wrangler 本地状态与构建缓存
+.wrangler/
+.mf/
+
+# TypeScript 增量构建信息
+*.tsbuildinfo
+
+# 测试转译产物
+.tmp-test/
+.tmp-offline/
+
+# Vite 增量构建临时文件
+vite.config.js.timestamp-*.mjs
+
+# 临时目录（勿提交；根目录 tmp/ 为误生成产物，可手动删除）
+tmp/
+
+# 环境变量与本地密钥
+.env
+.env.*
+.dev.vars
+!.env.example
+
+# 含明文密钥的部署配置
+# wrangler.worker.jsonc 内含 JWT_SECRET，已改用 `wrangler secret put` 管理
+# 待密钥轮换后，可移除本行并改为提交脱敏模板
+wrangler.worker.jsonc
+
+# 编辑器与系统文件
+.DS_Store
+Thumbs.db
+*.log
+
+# 本地开发笔记与临时抓取页面（不进公开仓库）
+.workbuddy/
+probe.html
+
+# 开发过程截图（含个人账号信息，勿提交）
+screenshots/
+
+# 参考稿与旧备份
+fei/
+*.bak
+wrangler.temp.jsonc

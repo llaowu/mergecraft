@@ -1,0 +1,13 @@
+{
+  "name": "mergecraft",
+  "pages_build_output_dir": "dist",
+  "compatibility_date": "2024-08-21",
+  "compatibility_flags": ["nodejs_compat"],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "mergecraft-db",
+      "database_id": "af721a39-728d-416e-acdc-ec8f45bf84f2"
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MergeCraft 素材库预览</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  padding: 40px 20px;
+  color: #1a1a2e;
+}
+.container { max-width: 1200px; margin: 0 auto; }
+h1 {
+  text-align: center;
+  color: white;
+  font-size: 32px;
+  margin-bottom: 8px;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+.subtitle {
+  text-align: center;
+  color: rgba(255,255,255,0.85);
+  font-size: 14px;
+  margin-bottom: 40px;
+}
+.pack {
+  background: white;
+  border-radius: 24px;
+  padding: 32px;
+  margin-bottom: 32px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+}
+.pack-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #f0f0f5;
+}
+.pack-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  color: white;
+}
+.pack-info h2 { font-size: 22px; color: #1a1a2e; }
+.pack-info p { font-size: 13px; color: #888; margin-top: 4px; }
+.pack-tag {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  margin-left: 8px;
+}
+.levels {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 20px 0;
+}
+.level-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+.level-circle {
+  border-radius: 50%;
+  background: #f8f8fc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #e8e8f0;
+  transition: transform 0.2s, box-shadow 0.2s;
+  overflow: hidden;
+}
+.level-circle:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+.level-circle img { width: 80%; height: 80%; object-fit: contain; }
+.level-name { font-size: 12px; color: #555; font-weight: 500; }
+.level-meta { font-size: 10px; color: #aaa; }
+.arrow {
+  font-size: 20px;
+  color: #ccc;
+  align-self: center;
+  padding-bottom: 20px;
+}
+.footer {
+  text-align: center;
+  color: rgba(255,255,255,0.7);
+  font-size: 12px;
+  margin-top: 20px;
+}
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 32px;
+}
+.stat {
+  text-align: center;
+  color: white;
+}
+.stat-num { font-size: 36px; font-weight: 800; }
+.stat-label { font-size: 13px; opacity: 0.8; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>🎮 MergeCraft 素材库预览</h1>
+  <p class="subtitle">3 套官方素材包 · 共 33 个等级素材 · SVG 矢量格式</p>
+
+  <div class="stats">
+    <div class="stat"><div class="stat-num">3</div><div class="stat-label">素材包</div></div>
+    <div class="stat"><div class="stat-num">33</div><div class="stat-label">素材数量</div></div>
+    <div class="stat"><div class="stat-num">11</div><div class="stat-label">每包等级</div></div>
+    <div class="stat"><div class="stat-num">SVG</div><div class="stat-label">矢量格式</div></div>
+  </div>
+
+  <!-- 经典水果 -->
+  <div class="pack">
+    <div class="pack-header">
+      <div class="pack-icon" style="background: linear-gradient(135deg, #ff6b6b, #ee5a24);">🍉</div>
+      <div class="pack-info">
+        <h2>经典水果 <span class="pack-tag" style="background:#fff0f0;color:#ee5a24;">官方</span></h2>
+        <p>经典合成大西瓜水果主题 · 从樱桃到哈密瓜共 11 级 · 素材来源: twemoji (CC BY 4.0)</p>
+      </div>
+    </div>
+    <div class="levels" id="fruits"></div>
+  </div>
+
+  <!-- 经典商品 -->
+  <div class="pack">
+    <div class="pack-header">
+      <div class="pack-icon" style="background: linear-gradient(135deg, #4834d4, #686de0);">📦</div>
+      <div class="pack-info">
+        <h2>经典商品 <span class="pack-tag" style="background:#f0f0ff;color:#4834d4;">官方</span></h2>
+        <p>日常商品主题 · 从钥匙到汽车共 11 级 · 价值递增 · 素材来源: twemoji (CC BY 4.0)</p>
+      </div>
+    </div>
+    <div class="levels" id="goods"></div>
+  </div>
+
+  <!-- 高校校徽 -->
+  <div class="pack">
+    <div class="pack-header">
+      <div class="pack-icon" style="background: linear-gradient(135deg, #0066CC, #004499);">🎓</div>
+      <div class="pack-info">
+        <h2>中国高校校徽 <span class="pack-tag" style="background:#f0f7ff;color:#0066CC;">官方</span></h2>
+        <p>中国知名高校校徽主题 · 共 11 所高校 · 合成升级感受名校进阶之路 · 原创 SVG 徽章</p>
+      </div>
+    </div>
+    <div class="levels" id="universities"></div>
+  </div>
+
+  <p class="footer">MergeCraft 素材库 · 生成时间: 2026-09-01 · 所有素材均可直接用于游戏合成</p>
+</div>
+
+<script>
+const packs = {
+  fruits: [
+    { name: '樱桃', radius: 14, score: 1 },
+    { name: '草莓', radius: 19, score: 3 },
+    { name: '葡萄', radius: 26, score: 6 },
+    { name: '橙子', radius: 34, score: 10 },
+    { name: '柠檬', radius: 42, score: 15 },
+    { name: '猕猴桃', radius: 50, score: 21 },
+    { name: '桃子', radius: 58, score: 28 },
+    { name: '菠萝', radius: 66, score: 36 },
+    { name: '椰子', radius: 74, score: 45 },
+    { name: '西瓜', radius: 84, score: 55 },
+    { name: '哈密瓜', radius: 96, score: 66 },
+  ],
+  goods: [
+    { name: '钥匙', radius: 14, score: 1 },
+    { name: '铅笔', radius: 19, score: 3 },
+    { name: '书本', radius: 26, score: 6 },
+    { name: '灯泡', radius: 34, score: 10 },
+    { name: '耳机', radius: 42, score: 15 },
+    { name: '相机', radius: 50, score: 21 },
+    { name: '游戏机', radius: 58, score: 28 },
+    { name: '手表', radius: 66, score: 36 },
+    { name: '手机', radius: 74, score: 45 },
+    { name: '笔记本', radius: 84, score: 55 },
+    { name: '汽车', radius: 96, score: 66 },
+  ],
+  universities: [
+    { name: '武大', full: '武汉大学', year: 1893 },
+    { name: '交大', full: '上海交大', year: 1896 },
+    { name: '浙大', full: '浙江大学', year: 1897 },
+    { name: '北大', full: '北京大学', year: 1898 },
+    { name: '复旦', full: '复旦大学', year: 1905 },
+    { name: '南大', full: '南京大学', year: 1902 },
+    { name: '清华', full: '清华大学', year: 1911 },
+    { name: '哈工大', full: '哈工大', year: 1920 },
+    { name: '中山', full: '中山大学', year: 1924 },
+    { name: '中科大', full: '中科大', year: 1958 },
+    { name: '西交', full: '西安交大', year: 1896 },
+  ],
+}
+
+const basePaths = {
+  fruits: 'classic-fruits',
+  goods: 'classic-goods',
+  universities: 'china-universities',
+}
+
+function renderPack(packId, items) {
+  const container = document.getElementById(packId)
+  const maxSize = 96
+  items.forEach((item, i) => {
+    const size = packId === 'universities' ? 50 + i * 5 : Math.max(36, item.radius * 0.9)
+    const div = document.createElement('div')
+    div.className = 'level-item'
+    div.innerHTML = `
+      <div class="level-circle" style="width:${size}px;height:${size}px;">
+        <img src="${basePaths[packId]}/${i + 1}.svg" alt="${item.name}" />
+      </div>
+      <div class="level-name">${item.name}</div>
+      <div class="level-meta">${item.score ? '+' + item.score + '分' : item.year}</div>
+    `
+    container.appendChild(div)
+    if (i < items.length - 1) {
+      const arrow = document.createElement('div')
+      arrow.className = 'arrow'
+      arrow.textContent = '→'
+      container.appendChild(arrow)
+    }
+  })
+}
+
+renderPack('fruits', packs.fruits)
+renderPack('goods', packs.goods)
+renderPack('universities', packs.universities)
+</script>
+</body>
+</html>

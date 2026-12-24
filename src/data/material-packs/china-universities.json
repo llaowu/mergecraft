@@ -1,0 +1,108 @@
+{
+  "id": "china-universities",
+  "name": "中国高校校徽",
+  "description": "中国知名高校校徽主题，共11所高校。合成升级感受名校进阶之路。",
+  "authorId": "official",
+  "authorName": "官方",
+  "levels": [
+    {
+      "level": 1,
+      "name": "武大",
+      "imageUrl": "/materials/china-universities/1.svg",
+      "radius": 20,
+      "score": 1,
+      "color": "#1A5276"
+    },
+    {
+      "level": 2,
+      "name": "交大",
+      "imageUrl": "/materials/china-universities/2.svg",
+      "radius": 28,
+      "score": 3,
+      "color": "#C0392B"
+    },
+    {
+      "level": 3,
+      "name": "浙大",
+      "imageUrl": "/materials/china-universities/3.svg",
+      "radius": 36,
+      "score": 6,
+      "color": "#0066CC"
+    },
+    {
+      "level": 4,
+      "name": "北大",
+      "imageUrl": "/materials/china-universities/4.svg",
+      "radius": 44,
+      "score": 10,
+      "color": "#8B0000"
+    },
+    {
+      "level": 5,
+      "name": "复旦",
+      "imageUrl": "/materials/china-universities/5.svg",
+      "radius": 52,
+      "score": 15,
+      "color": "#003366"
+    },
+    {
+      "level": 6,
+      "name": "南大",
+      "imageUrl": "/materials/china-universities/6.svg",
+      "radius": 60,
+      "score": 21,
+      "color": "#4A235A"
+    },
+    {
+      "level": 7,
+      "name": "清华",
+      "imageUrl": "/materials/china-universities/7.svg",
+      "radius": 68,
+      "score": 28,
+      "color": "#6A1B9A"
+    },
+    {
+      "level": 8,
+      "name": "哈工大",
+      "imageUrl": "/materials/china-universities/8.svg",
+      "radius": 76,
+      "score": 36,
+      "color": "#1565C0"
+    },
+    {
+      "level": 9,
+      "name": "中山",
+      "imageUrl": "/materials/china-universities/9.svg",
+      "radius": 84,
+      "score": 45,
+      "color": "#006400"
+    },
+    {
+      "level": 10,
+      "name": "中科大",
+      "imageUrl": "/materials/china-universities/10.svg",
+      "radius": 92,
+      "score": 55,
+      "color": "#0D47A1"
+    },
+    {
+      "level": 11,
+      "name": "西交",
+      "imageUrl": "/materials/china-universities/11.svg",
+      "radius": 100,
+      "score": 66,
+      "color": "#B71C1C"
+    }
+  ],
+  "thumbnailUrl": "/materials/china-universities/11.svg",
+  "isOfficial": true,
+  "isPublic": true,
+  "playCount": 0,
+  "likeCount": 0,
+  "createdAt": "2026-09-01T11:46:16.310Z",
+  "updatedAt": "2026-09-01T11:46:16.310Z",
+  "tags": [
+    "官方",
+    "高校"
+  ]
+}

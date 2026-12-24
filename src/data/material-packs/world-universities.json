@@ -1,0 +1,25 @@
+{
+  "id": "world-universities",
+  "name": "中国名校合成",
+  "description": "从中科大到南大，13所中国顶尖名校校徽合成游戏。合成升级感受名校进阶之路，最终合成世界第一的大学！",
+  "authorId": "official",
+  "authorName": "官方",
+  "category": "高校",
+  "tags": ["官方", "高校", "校徽"],
+  "isOfficial": true,
+  "levels": [
+    { "level": 1, "name": "中科大", "radius": 13, "score": 10, "color": "#003DA5", "imageUrl": "/materials/world-universities/ustc.svg" },
+    { "level": 2, "name": "同济", "radius": 16, "score": 20, "color": "#003D7A", "imageUrl": "/materials/world-universities/tongji.svg" },
+    { "level": 3, "name": "西安交大", "radius": 20, "score": 30, "color": "#C8102E", "imageUrl": "/materials/world-universities/xjtu.svg" },
+    { "level": 4, "name": "哈工大", "radius": 25, "score": 40, "color": "#003D7A", "imageUrl": "/materials/world-universities/hit.svg" },
+    { "level": 5, "name": "武大", "radius": 31, "score": 50, "color": "#C8102E", "imageUrl": "/materials/world-universities/whu.svg" },
+    { "level": 6, "name": "人大", "radius": 39, "score": 60, "color": "#A4193D", "imageUrl": "/materials/world-universities/ruc.svg" },
+    { "level": 7, "name": "复旦", "radius": 49, "score": 70, "color": "#003D7A", "imageUrl": "/materials/world-universities/fdu.svg" },
+    { "level": 8, "name": "上海交大", "radius": 61, "score": 80, "color": "#C8102E", "imageUrl": "/materials/world-universities/sjtu.svg" },
+    { "level": 9, "name": "浙大", "radius": 75, "score": 90, "color": "#003DA5", "imageUrl": "/materials/world-universities/zju.svg" },
+    { "level": 10, "name": "中山", "radius": 85, "score": 100, "color": "#006633", "imageUrl": "/materials/world-universities/sysu.png" },
+    { "level": 11, "name": "北大", "radius": 91, "score": 110, "color": "#8B0000", "imageUrl": "/materials/world-universities/pku.svg" },
+    { "level": 12, "name": "清华", "radius": 109, "score": 120, "color": "#4B2E83", "imageUrl": "/materials/world-universities/thu.svg" },
+    { "level": 13, "name": "南大", "radius": 129, "score": 130, "color": "#4B2E83", "imageUrl": "/materials/world-universities/nju.svg" }
+  ]
+}

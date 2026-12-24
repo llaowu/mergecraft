@@ -1,0 +1,23 @@
+{
+  "generatedAt": "2026-09-03T12:10:00.000Z",
+  "packs": [
+    {
+      "id": "classic-fruits",
+      "name": "经典水果",
+      "count": 11,
+      "source": "twemoji (CC BY 4.0)"
+    },
+    {
+      "id": "classic-goods",
+      "name": "经典商品",
+      "count": 11,
+      "source": "twemoji (CC BY 4.0)"
+    },
+    {
+      "id": "world-universities",
+      "name": "中国名校合成",
+      "count": 13,
+      "source": "高校官方校徽 SVG/PNG"
+    }
+  ]
+}
